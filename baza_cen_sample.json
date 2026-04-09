@@ -1,0 +1,133 @@
+{
+  "metadata": {
+    "wersja": "1.0-demo",
+    "opis": "Sample price database for demo purposes. All values are fictional.",
+    "ostatnia_aktualizacja": "2026-04-09"
+  },
+  "koszty_wewnetrzne_stale": {
+    "opis": "Fixed internal rates - GPT does not modify these values",
+    "pozycje": {
+      "event_manager": {"cena": 600, "jednostka": "dzień"},
+      "grafik_2d": {"cena": 100, "jednostka": "godzina"},
+      "grafik_dtp": {"cena": 80, "jednostka": "godzina"},
+      "account_manager": {"cena": 600, "jednostka": "dzień"},
+      "koordynator_techniczny": {"cena": 600, "jednostka": "dzień"},
+      "obsluga_techniczna": {"cena": 450, "jednostka": "dzień"},
+      "hostessa": {"cena": 400, "jednostka": "dzień"},
+      "nocleg_produkcja": {"cena": 300, "jednostka": "noc"},
+      "dieta": {"cena": 50, "jednostka": "dzień"},
+      "transport_wlasny": {"cena": 1.5, "jednostka": "km"},
+      "transport_dostawczy": {"cena": 2.5, "jednostka": "km"}
+    }
+  },
+  "koszty_zewnetrzne_referencyjne": {
+    "opis": "Reference prices from sample projects - GPT uses these as benchmarks",
+    "noclegi": {
+      "pokoj_1os_hotel_4_premium": {
+        "widelki": "500-600",
+        "przyklady": [
+          {"event": "Event_Krakow_Maj", "miasto": "Kraków", "cena": 580, "kontekst": "Hotel 4* premium, high-season"},
+          {"event": "Event_Warszawa_Lipiec", "miasto": "Warszawa", "cena": 520, "kontekst": "Hotel 4* centrum"}
+        ]
+      },
+      "pokoj_1os_hotel_4_standard": {
+        "widelki": "400-500",
+        "przyklady": [
+          {"event": "Event_Gdansk_Wrzesien", "miasto": "Gdańsk", "cena": 420, "kontekst": "Hotel 4* standard, low-season"}
+        ]
+      },
+      "pokoj_1os_hotel_3": {
+        "widelki": "250-400",
+        "przyklady": [
+          {"event": "Event_Katowice_Marzec", "miasto": "Katowice", "cena": 300, "kontekst": "Hotel 3*, off-season"}
+        ]
+      }
+    },
+    "gastronomia": {
+      "lunch_serwowany": {
+        "widelki": "120-200",
+        "przyklady": [
+          {"event": "Event_Warszawa_Lipiec", "miasto": "Warszawa", "cena": 180, "kontekst": "3-course lunch, 150 pax"},
+          {"event": "Event_Krakow_Maj", "miasto": "Kraków", "cena": 160, "kontekst": "Buffet lunch, 200 pax"}
+        ]
+      },
+      "kolacja_gala": {
+        "widelki": "250-450",
+        "przyklady": [
+          {"event": "Event_Warszawa_Lipiec", "miasto": "Warszawa", "cena": 380, "kontekst": "Gala dinner 4-course, 200 pax"}
+        ]
+      },
+      "przerwa_kawowa": {
+        "widelki": "40-80",
+        "przyklady": [
+          {"event": "Event_Gdansk_Wrzesien", "miasto": "Gdańsk", "cena": 55, "kontekst": "Standard coffee break"}
+        ]
+      }
+    },
+    "transport": {
+      "autokar_50os": {
+        "widelki": "2500-4000",
+        "przyklady": [
+          {"event": "Event_Krakow_Maj", "miasto": "Kraków", "cena": 3200, "kontekst": "Full-day rental + driver"}
+        ]
+      },
+      "van_transfer": {
+        "widelki": "800-1500",
+        "przyklady": [
+          {"event": "Event_Warszawa_Lipiec", "miasto": "Warszawa", "cena": 1100, "kontekst": "Airport transfer, 8 pax"}
+        ]
+      }
+    },
+    "atrakcje": {
+      "dj_set": {
+        "widelki": "2000-5000",
+        "przyklady": [
+          {"event": "Event_Warszawa_Lipiec", "miasto": "Warszawa", "cena": 3500, "kontekst": "4h evening set"}
+        ]
+      },
+      "animacje_teambuilding": {
+        "widelki": "3000-8000",
+        "przyklady": [
+          {"event": "Event_Gdansk_Wrzesien", "miasto": "Gdańsk", "cena": 5000, "kontekst": "Outdoor activities, 100 pax"}
+        ]
+      }
+    },
+    "produkcja_materialy": {
+      "roll_up": {
+        "widelki": "200-400",
+        "przyklady": [
+          {"event": "Event_Warszawa_Lipiec", "miasto": "Warszawa", "cena": 280, "kontekst": "Standard 85x200cm with print"}
+        ]
+      },
+      "scianka_led": {
+        "widelki": "8000-15000",
+        "przyklady": [
+          {"event": "Event_Krakow_Maj", "miasto": "Kraków", "cena": 12000, "kontekst": "4x3m LED wall, setup included"}
+        ]
+      }
+    },
+    "infrastruktura_eventowa": {
+      "wynajem_sali_konferencyjnej": {
+        "widelki": "3000-10000",
+        "przyklady": [
+          {"event": "Event_Warszawa_Lipiec", "miasto": "Warszawa", "cena": 7500, "kontekst": "Conference hall 250 pax, full day"}
+        ]
+      },
+      "naglosnienie_standard": {
+        "widelki": "2500-5000",
+        "przyklady": [
+          {"event": "Event_Gdansk_Wrzesien", "miasto": "Gdańsk", "cena": 3800, "kontekst": "PA system + 2 mics + technician"}
+        ]
+      }
+    }
+  },
+  "zasady_decyzyjne": {
+    "opis": "Rules for selecting prices from ranges",
+    "reguly": [
+      "Use lower range for off-season events (January-March, November)",
+      "Use upper range for premium clients or high-season (May-September)",
+      "For standard clients in mid-season, use middle of the range",
+      "Always justify the selected price in the 'opis' column"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+# Environment variables (API keys!)
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# Real production data — NEVER commit
+baza_cen.json
+baza_cen_production.json
+Briefy i kosztorysy/
+briefy/
+*_realne.*
+*_production.*
+
+# OpenAI / API logs
+*.log
+openai_responses/
